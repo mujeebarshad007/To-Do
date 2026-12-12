@@ -1,12 +1,16 @@
 import express from "express";
 import dotenv from "dotenv/config";
 import mongoose from "mongoose";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 // instantiate express
 const app = express();
+const currentDirectory = path.dirname(fileURLToPath(import.meta.url));
 
 // config ejs
 app.set("view engine", "ejs");
+app.set("views", path.join(currentDirectory, "views"));
 
 // Serve static files from the "public" directory
 app.use(express.static("public"));

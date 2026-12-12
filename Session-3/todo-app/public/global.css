@@ -58,3 +58,21 @@ nav {
     gap: 10px;
   }
 }
+
+/* Small visual polish */
+body { color: #263228; background: #f5f7f3; }
+nav { color: #fff; background: #52694e; box-shadow: 0 4px 14px #2632281a; z-index: 2; }
+.create-todo, .search-todo { max-width: 900px; margin: 20px auto; padding: 18px; border: 1px solid #e4e9e0; border-radius: 14px; background: #fff; }
+.create-todo form { display: grid; gap: 10px; }
+input, textarea { width: 100%; padding: 10px 12px; border: 1px solid #dce3d8; border-radius: 8px; font: inherit; }
+button { padding: 8px 13px; border: 0; border-radius: 8px; color: #fff; background: #52694e; font: inherit; cursor: pointer; }
+button:hover { background: #3d533a; }
+.todo-container { max-width: 1100px; margin: 0 auto; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+.todo-container .todo { padding: 15px; border: 1px solid #e4e9e0; border-radius: 12px; background: #fff; box-shadow: 0 4px 14px #2632280d; }
+.update-todo { position: fixed; inset: 0; z-index: 5; transform: none; background: #1f2a1e8c; }
+.update-todo form { width: min(420px, calc(100% - 32px)); padding: 20px; border-radius: 14px; }
+
+@media (max-width: 600px) {
+  body { padding-inline: 12px; }
+  .create-todo, .search-todo { padding: 15px; }
+}
